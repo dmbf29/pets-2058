@@ -63,4 +63,5 @@ group :test do
   gem "selenium-webdriver"
 end
 
+gem 'faker', :git => 'https://github.com/faker-ruby/faker.git', :branch => 'main'
 gem 'ostruct'

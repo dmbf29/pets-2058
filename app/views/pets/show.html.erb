@@ -1,0 +1,9 @@
+<div class="container">
+  <h1><%= @pet.name %></h1>
+  <p><%= @pet.species %></p>
+  <p><%= @pet.address %></p>
+  <p><%= @pet.found_on %></p>
+  <%= link_to root_path, class: 'btn btn-success mt-2' do %>
+    <i class="fa-solid fa-house"></i>
+  <% end %>
+</div>

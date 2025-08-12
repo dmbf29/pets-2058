@@ -1,0 +1,16 @@
+<div class="container mt-2">
+  <h1>Found Pets</h1>
+  <div class="cards">
+    <% @pets.each do |pet| %>
+      <%= link_to pet_path(pet), class: 'text-decoration-none text-black' do %>
+        <div class="card-product">
+          <%= image_tag "#{pet.species}.png", alt: "text" %>
+          <div class="card-product-infos">
+            <h2><%= pet.name %></h2>
+            <p><%= pet.address %></p>
+          </div>
+        </div>
+      <% end %>
+    <% end %>
+  </div>
+</div>
